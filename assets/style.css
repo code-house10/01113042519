@@ -201,3 +201,5 @@ footer .fl .hlogo{height:80px;margin:0 auto 12px;border-radius:10px}
 
 /* Compact review card */
 .gr{width:285px;right:12px;border-radius:14px;top:auto;bottom:18px;transform:none}.gr.min{transform:translateX(calc(100% + 20px))}.gr-h{padding:7px 9px;gap:5px}.gr-h .lbl{font-size:10px}.gr-h .avg{font-size:14px}.gr-h .stars,.gr-h .cnt{font-size:11px}.gr-body{height:135px}.gr-it{padding:9px 11px}.gr-u{gap:8px;margin-bottom:5px}.gr-u img,.gr-u .ph{width:36px;height:36px}.gr-u b{font-size:12px}.gr-u .stars{font-size:12px}.gr-t{font-size:12px;line-height:1.6;-webkit-line-clamp:4}.gr-bar{height:3px}.gr-x{font-size:18px}@media(max-width:767px){.gr{width:min(220px,calc(100vw - 20px));right:8px;bottom:120px}.gr-body{height:125px}.gr-t{font-size:11px}.gr-u b{font-size:11px}}
+
+.gr-h{flex-wrap:nowrap;justify-content:space-between;padding:4px 9px}.gr-h .lbl{font-size:11px}.gr-h .gr-x{margin-inline-start:auto;line-height:1.1}

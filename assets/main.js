@@ -28,10 +28,9 @@
   function stars(n){n=Math.round(n||0);return '★'.repeat(n)+'<span class="e">'+'★'.repeat(5-n)+'</span>'}
   function widget(){
     var R=(window.DREAM_REVIEWS||[]).filter(function(r){return r&&r.text}); if(!R.length) return;
-    var demo=window.DREAM_REVIEWS_IS_DEMO===true; var label=demo?"نماذج افتراضية • صور توضيحية":"آراء العملاء";
-    var rated=R.filter(function(r){return r.stars}), avg=rated.length?rated.reduce(function(s,r){return s+r.stars},0)/rated.length:0;
+    var demo=window.DREAM_REVIEWS_IS_DEMO===true; var label="آراء وتقييمات";
     var box=document.createElement('aside'); box.className='gr'; box.setAttribute('aria-label',label);
-    box.innerHTML='<div class="gr-h"><span class="lbl">'+label+'</span>'+(avg?'<span class="avg">'+avg.toFixed(1)+'</span>':'')+('<span class="stars">'+stars(avg)+'</span><span class="cnt">('+R.length+')</span>')+'<button class="gr-x" aria-label="إخفاء التقييمات">×</button></div>'+
+    box.innerHTML='<div class="gr-h"><span class="lbl">'+label+'</span>'+'<button class="gr-x" aria-label="إخفاء التقييمات">×</button></div>'+
       '<div class="gr-body">'+R.map(function(r){
         var av=r.img?'<img src="'+r.img+'" alt="'+esc(r.name)+'" width="40" height="40" loading="lazy">':'<span class="ph">'+esc(r.name.trim().charAt(0))+'</span>';
         return '<div class="gr-it"><div class="gr-u">'+av+'<div><b>'+esc(r.name)+'</b>'+(r.stars?'<div class="stars">'+stars(r.stars)+'</div>':'')+'</div></div><p class="gr-t">'+esc(r.text)+'</p></div>';
